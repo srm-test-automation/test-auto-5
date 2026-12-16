@@ -26,3 +26,12 @@
 
 - **Tag**: `v1.0.0-test-auto-5-20261216-055727-r3`
 - **Branch**: `main`
+
+
+---
+## Release Notes — v1.0.0-test-auto-5-20261216-055833-r4
+
+> Auto-generated on 2026-12-16 05:58:33 UTC (release 4/8 for repo test-auto-5)
+
+- **Tag**: `v1.0.0-test-auto-5-20261216-055833-r4`
+- **Branch**: `main`
